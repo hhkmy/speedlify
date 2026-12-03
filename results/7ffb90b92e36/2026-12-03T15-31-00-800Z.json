@@ -1,0 +1,20 @@
+{
+  "url": "https://stats.hhk.my.id/",
+  "name": "Stats",
+  "group": "services",
+  "groupName": "Services",
+  "timestamp": 1796311860800,
+  "date": "2026-12-03T15:31:00.800Z",
+  "runId": "2026-12-03T15-30-02-223Z",
+  "formFactor": "mobile",
+  "requestedRuns": 1,
+  "completedRuns": 0,
+  "durationMs": 47069,
+  "error": "FAILED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Details: net::ERR_ABORTED)",
+  "errors": [
+    "FAILED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Details: net::ERR_ABORTED)"
+  ],
+  "field": null,
+  "axe": null,
+  "consecutiveFailures": 1
+}
