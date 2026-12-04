@@ -1,0 +1,197 @@
+{
+  "url": "https://hhk.my.id/books",
+  "name": "Books",
+  "group": "pages",
+  "groupName": "Pages",
+  "timestamp": 1796405900937,
+  "date": "2026-12-04T17:38:20.937Z",
+  "runId": "2026-12-04T17-38-02-173Z",
+  "formFactor": "mobile",
+  "requestedRuns": 1,
+  "completedRuns": 1,
+  "durationMs": 9460,
+  "error": null,
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://hhk.my.id/books",
+    "finalUrl": "https://hhk.my.id/books/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1241,
+      "lcp": 1691,
+      "si": 1241,
+      "tbt": 0,
+      "tti": 1691,
+      "cls": 0.001,
+      "ttfb": 491,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 85,
+      "networkRtt": 0,
+      "networkServerLatency": 41.1
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 103.6,
+      "elementRenderDelay": 86.7
+    },
+    "weight": {
+      "total": 1060484,
+      "requests": 13,
+      "mainDocument": 25952,
+      "byType": {
+        "total": {
+          "bytes": 1057455,
+          "requests": 12
+        },
+        "image": {
+          "bytes": 907404,
+          "requests": 4
+        },
+        "font": {
+          "bytes": 77834,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 29688,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 25952,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 14152,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 2425,
+          "requests": 4
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 1,
+      "stylesheets": 1,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 308.3,
+      "byGroup": {
+        "other": 166,
+        "styleLayout": 50.4,
+        "scriptEvaluation": 41.4,
+        "paintCompositeRender": 21.8,
+        "parseHTML": 20.3,
+        "scriptParseCompile": 8.4
+      },
+      "bootupMs": 21.7,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 366,
+      "depth": 11,
+      "maxChildren": 16
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 22597,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 348,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 22,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 17,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h2",
+      "legacyHttpRequests": 0,
+      "redirectMs": 791.1,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 29
+    },
+    "environment": {
+      "lighthouseVersion": "13.4.1",
+      "benchmarkIndex": 2560,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-04T17:38:22.258Z",
+      "runtimeMs": 6626.8
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a64c95bf4bd7861e-SEA",
+      "server": "cloudflare"
+    },
+    "violations": 0,
+    "passes": 340,
+    "incomplete": 0,
+    "violationRules": 0,
+    "version": "4.13.0",
+    "top": [],
+    "error": null
+  },
+  "consecutiveFailures": 0
+}
