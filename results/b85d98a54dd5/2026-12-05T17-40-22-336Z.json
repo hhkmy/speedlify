@@ -1,0 +1,288 @@
+{
+  "url": "https://channelenth.my.id/",
+  "name": "Channel Enth",
+  "group": "services",
+  "groupName": "Services",
+  "timestamp": 1796492422336,
+  "date": "2026-12-05T17:40:22.336Z",
+  "runId": "2026-12-05T17-39-46-360Z",
+  "formFactor": "mobile",
+  "requestedRuns": 1,
+  "completedRuns": 1,
+  "durationMs": 12484,
+  "error": null,
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://channelenth.my.id/",
+    "finalUrl": "https://channelenth.my.id/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 88,
+      "accessibility": 96,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 96
+    },
+    "timings": {
+      "fcp": 1736,
+      "lcp": 2585,
+      "si": 2482,
+      "tbt": 263,
+      "tti": 9554,
+      "cls": 0.104,
+      "ttfb": 499,
+      "maxPotentialFid": 200,
+      "serverResponseTime": 65,
+      "networkRtt": 52.7,
+      "networkServerLatency": 82.2
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 175.5,
+      "elementRenderDelay": 157.5
+    },
+    "weight": {
+      "total": 1576900,
+      "requests": 39,
+      "mainDocument": 16843,
+      "byType": {
+        "total": {
+          "bytes": 1501731,
+          "requests": 38
+        },
+        "script": {
+          "bytes": 898098,
+          "requests": 11
+        },
+        "image": {
+          "bytes": 420088,
+          "requests": 13
+        },
+        "font": {
+          "bytes": 77847,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 46704,
+          "requests": 7
+        },
+        "stylesheet": {
+          "bytes": 31185,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 27809,
+          "requests": 5
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 607213,
+          "requests": 18
+        }
+      },
+      "scripts": 11,
+      "stylesheets": 1,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 6,
+      "bytes": 571363,
+      "mainThreadMs": 152.1,
+      "top": [
+        {
+          "entity": "Google Tag Manager",
+          "bytes": 301896,
+          "mainThreadMs": 77.9,
+          "byType": {
+            "script": 301896
+          },
+          "typedBytes": 301896
+        },
+        {
+          "entity": "Google/Doubleclick Ads",
+          "bytes": 233559,
+          "mainThreadMs": 59,
+          "byType": {
+            "script": 233559
+          },
+          "typedBytes": 233559
+        },
+        {
+          "entity": "adtrafficquality.google",
+          "bytes": 22656,
+          "mainThreadMs": 6.3,
+          "byType": {
+            "script": 8390,
+            "other": 14249,
+            "image": 17
+          },
+          "typedBytes": 22656
+        },
+        {
+          "entity": "Cloudflare",
+          "bytes": 10478,
+          "mainThreadMs": 8.9,
+          "byType": {
+            "script": 10478
+          },
+          "typedBytes": 10478
+        },
+        {
+          "entity": "flagcdn.com",
+          "bytes": 2215,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 2215
+          },
+          "typedBytes": 2215
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2254,
+      "byGroup": {
+        "scriptEvaluation": 1025.1,
+        "other": 631.6,
+        "styleLayout": 251.1,
+        "scriptParseCompile": 233.7,
+        "paintCompositeRender": 69.3,
+        "parseHTML": 23.9,
+        "garbageCollection": 19.3
+      },
+      "bootupMs": 1163.3,
+      "longTasks": 10,
+      "longestTaskMs": 200
+    },
+    "dom": {
+      "elements": 653,
+      "depth": 12,
+      "maxChildren": 10
+    },
+    "waste": {
+      "unusedJsBytes": 542054,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 10603,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 362,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 135696.93603351957,
+      "poorlyCachedCount": 10
+    },
+    "accessibility": {
+      "failingCount": 2,
+      "applicableCount": 28,
+      "failingNodes": 8,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 6
+        },
+        {
+          "id": "label-content-name-mismatch",
+          "title": "Elements with visible text labels do not have matching accessible names.",
+          "weight": 0,
+          "nodes": 2
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 1,
+      "applicableCount": 17,
+      "failing": [
+        {
+          "id": "valid-source-maps",
+          "title": "Missing source maps for large first-party JavaScript",
+          "weight": 0,
+          "nodes": 1
+        }
+      ]
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 42
+    },
+    "environment": {
+      "lighthouseVersion": "13.4.1",
+      "benchmarkIndex": 2843,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-05T17:40:23.572Z",
+      "runtimeMs": 9634.6
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "hugo",
+      "name": "Hugo",
+      "icon": "Hugo",
+      "version": "0.166.0",
+      "source": "meta",
+      "raw": "Hugo 0.166.0"
+    },
+    "probe": {
+      "metas": [
+        "Hugo 0.166.0"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a654d6284bb5dfee-IAD",
+      "server": "cloudflare"
+    },
+    "violations": 8,
+    "passes": 973,
+    "incomplete": 32,
+    "violationRules": 2,
+    "version": "4.13.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 6,
+        "help": "Elements must meet minimum color contrast ratio thresholds"
+      },
+      {
+        "id": "image-redundant-alt",
+        "impact": "minor",
+        "nodes": 2,
+        "help": "Alternative text of images should not be repeated as text"
+      }
+    ],
+    "error": null
+  },
+  "consecutiveFailures": 0
+}

@@ -1,0 +1,233 @@
+{
+  "url": "https://stats.hhk.my.id/",
+  "name": "Stats",
+  "group": "services",
+  "groupName": "Services",
+  "timestamp": 1796492392419,
+  "date": "2026-12-05T17:39:52.419Z",
+  "runId": "2026-12-05T17-39-46-360Z",
+  "formFactor": "mobile",
+  "requestedRuns": 1,
+  "completedRuns": 1,
+  "durationMs": 12076,
+  "error": null,
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://stats.hhk.my.id/",
+    "finalUrl": "https://stats.hhk.my.id/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 78,
+      "accessibility": 98,
+      "best-practices": 100,
+      "seo": 92,
+      "agentic-browsing": 86
+    },
+    "timings": {
+      "fcp": 1996,
+      "lcp": 2166,
+      "si": 1996,
+      "tbt": 477,
+      "tti": 2967,
+      "cls": 0.167,
+      "ttfb": 504,
+      "maxPotentialFid": 400,
+      "serverResponseTime": 122,
+      "networkRtt": 25.7,
+      "networkServerLatency": 141.6
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 254.5,
+      "elementRenderDelay": 315.7
+    },
+    "weight": {
+      "total": 154957,
+      "requests": 32,
+      "mainDocument": 3040,
+      "byType": {
+        "total": {
+          "bytes": 154957,
+          "requests": 32
+        },
+        "image": {
+          "bytes": 71200,
+          "requests": 8
+        },
+        "script": {
+          "bytes": 41711,
+          "requests": 4
+        },
+        "other": {
+          "bytes": 19839,
+          "requests": 13
+        },
+        "stylesheet": {
+          "bytes": 19167,
+          "requests": 6
+        },
+        "document": {
+          "bytes": 3040,
+          "requests": 1
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "font": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 85000,
+          "requests": 18
+        }
+      },
+      "scripts": 4,
+      "stylesheets": 6,
+      "fonts": 0
+    },
+    "thirdParty": {
+      "count": 1,
+      "bytes": 85000,
+      "mainThreadMs": 0,
+      "top": [
+        {
+          "entity": "GitHub",
+          "bytes": 85000,
+          "mainThreadMs": 0,
+          "byType": {
+            "image": 71200,
+            "other": 13800
+          },
+          "typedBytes": 85000
+        }
+      ]
+    },
+    "mainThread": {
+      "total": 2689.6,
+      "byGroup": {
+        "scriptEvaluation": 1085,
+        "other": 956.7,
+        "styleLayout": 318.2,
+        "parseHTML": 248.8,
+        "paintCompositeRender": 75.7,
+        "scriptParseCompile": 5.2
+      },
+      "bootupMs": 1087.9,
+      "longTasks": 10,
+      "longestTaskMs": 400
+    },
+    "dom": {
+      "elements": 314,
+      "depth": 8,
+      "maxChildren": 52
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 0,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 12330,
+      "renderBlockingMs": 2656,
+      "renderBlockingCount": 5,
+      "poorlyCachedBytes": 68233.33333333333,
+      "poorlyCachedCount": 8
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 20,
+      "failingNodes": 1,
+      "failing": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "weight": 3,
+          "nodes": 1
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 17,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 1,
+      "applicableCount": 9,
+      "failing": [
+        {
+          "id": "meta-description",
+          "title": "Document does not have a meta description",
+          "weight": 1,
+          "nodes": null
+        }
+      ]
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 8
+    },
+    "environment": {
+      "lighthouseVersion": "13.4.1",
+      "benchmarkIndex": 2510,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-05T17:39:55.621Z",
+      "runtimeMs": 9796.1
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "github",
+      "name": "GitHub Pages",
+      "icon": "Github",
+      "source": "x-github-request-id"
+    },
+    "headers": {
+      "cf-ray": "a654d542b890d6b9-IAD",
+      "server": "cloudflare",
+      "via": "1.1 varnish",
+      "x-fastly-request-id": "14cc6f8cc084bbb0962d6938f018e6d2bc159820",
+      "x-github-request-id": "B162:21E050:DDFBF7:11BD66A:6B144C6B",
+      "x-served-by": "cache-iad-kiad7000054-IAD"
+    },
+    "violations": 1,
+    "passes": 643,
+    "incomplete": 20,
+    "violationRules": 1,
+    "version": "4.13.0",
+    "top": [
+      {
+        "id": "heading-order",
+        "impact": "moderate",
+        "nodes": 1,
+        "help": "Heading levels should only increase by one"
+      }
+    ],
+    "error": null
+  },
+  "consecutiveFailures": 0
+}
