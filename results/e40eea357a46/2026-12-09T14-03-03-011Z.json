@@ -1,0 +1,211 @@
+{
+  "url": "https://hhk.my.id/shop",
+  "name": "Shop",
+  "group": "pages",
+  "groupName": "Pages",
+  "timestamp": 1796824983011,
+  "date": "2026-12-09T14:03:03.011Z",
+  "runId": "2026-12-09T14-02-34-142Z",
+  "formFactor": "mobile",
+  "requestedRuns": 1,
+  "completedRuns": 1,
+  "durationMs": 9733,
+  "error": null,
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://hhk.my.id/shop",
+    "finalUrl": "https://hhk.my.id/shop/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 97,
+      "accessibility": 95,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1403,
+      "lcp": 2435,
+      "si": 1403,
+      "tbt": 31,
+      "tti": 2435,
+      "cls": 0.001,
+      "ttfb": 468,
+      "maxPotentialFid": 85,
+      "serverResponseTime": 49,
+      "networkRtt": 0,
+      "networkServerLatency": 17.7
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 75.8,
+      "elementRenderDelay": 104
+    },
+    "weight": {
+      "total": 155613,
+      "requests": 9,
+      "mainDocument": 25390,
+      "byType": {
+        "total": {
+          "bytes": 152674,
+          "requests": 8
+        },
+        "font": {
+          "bytes": 77827,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 29671,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 25390,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 14162,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 3488,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 2136,
+          "requests": 3
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 1,
+      "stylesheets": 1,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 525.3,
+      "byGroup": {
+        "other": 218,
+        "styleLayout": 164.4,
+        "scriptEvaluation": 52.3,
+        "paintCompositeRender": 52,
+        "parseHTML": 29.3,
+        "scriptParseCompile": 9.3
+      },
+      "bootupMs": 29.4,
+      "longTasks": 1,
+      "longestTaskMs": 85
+    },
+    "dom": {
+      "elements": 833,
+      "depth": 13,
+      "maxChildren": 16
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 20466,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 317,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 1,
+      "applicableCount": 22,
+      "failingNodes": 5,
+      "failing": [
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "weight": 7,
+          "nodes": 5
+        }
+      ]
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 17,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 767.7,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 33
+    },
+    "environment": {
+      "lighthouseVersion": "13.4.1",
+      "benchmarkIndex": 2478,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-09T14:03:04.300Z",
+      "runtimeMs": 7199.4
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": null,
+    "probe": {
+      "metas": [],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "icon": "Cloudflare",
+      "source": "server"
+    },
+    "headers": {
+      "cf-ray": "a6748d420a998931-ATL",
+      "server": "cloudflare"
+    },
+    "violations": 5,
+    "passes": 1198,
+    "incomplete": 52,
+    "violationRules": 1,
+    "version": "4.13.0",
+    "top": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 5,
+        "help": "Elements must meet minimum color contrast ratio thresholds"
+      }
+    ],
+    "error": null
+  },
+  "consecutiveFailures": 0
+}
