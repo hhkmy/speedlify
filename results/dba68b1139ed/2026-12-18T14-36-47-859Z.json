@@ -1,0 +1,207 @@
+{
+  "url": "https://netlify.hhk.my.id/",
+  "name": "Netlify Mirror",
+  "group": "services",
+  "groupName": "Services",
+  "timestamp": 1797604607859,
+  "date": "2026-12-18T14:36:47.859Z",
+  "runId": "2026-12-18T14-36-02-072Z",
+  "formFactor": "mobile",
+  "requestedRuns": 1,
+  "completedRuns": 1,
+  "durationMs": 9380,
+  "error": null,
+  "variance": null,
+  "lab": {
+    "requestedUrl": "https://netlify.hhk.my.id/",
+    "finalUrl": "https://netlify.hhk.my.id/",
+    "redirect": null,
+    "statusCode": "ok",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100,
+      "agentic-browsing": 100
+    },
+    "timings": {
+      "fcp": 1253,
+      "lcp": 2153,
+      "si": 1291,
+      "tbt": 0,
+      "tti": 2153,
+      "cls": 0.001,
+      "ttfb": 551,
+      "maxPotentialFid": 16,
+      "serverResponseTime": 274,
+      "networkRtt": 15.9,
+      "networkServerLatency": 101.4
+    },
+    "lcpBreakdown": {
+      "timeToFirstByte": 430.1,
+      "elementRenderDelay": 127.1
+    },
+    "weight": {
+      "total": 147363,
+      "requests": 8,
+      "mainDocument": 24057,
+      "byType": {
+        "total": {
+          "bytes": 144560,
+          "requests": 7
+        },
+        "font": {
+          "bytes": 77888,
+          "requests": 1
+        },
+        "stylesheet": {
+          "bytes": 24682,
+          "requests": 1
+        },
+        "document": {
+          "bytes": 24057,
+          "requests": 1
+        },
+        "script": {
+          "bytes": 13114,
+          "requests": 1
+        },
+        "image": {
+          "bytes": 3032,
+          "requests": 1
+        },
+        "other": {
+          "bytes": 1787,
+          "requests": 2
+        },
+        "media": {
+          "bytes": 0,
+          "requests": 0
+        },
+        "third-party": {
+          "bytes": 0,
+          "requests": 0
+        }
+      },
+      "scripts": 1,
+      "stylesheets": 1,
+      "fonts": 1
+    },
+    "thirdParty": {
+      "count": 0,
+      "bytes": 0,
+      "mainThreadMs": 0,
+      "top": []
+    },
+    "mainThread": {
+      "total": 220.5,
+      "byGroup": {
+        "other": 100.5,
+        "styleLayout": 53.6,
+        "scriptEvaluation": 31.4,
+        "parseHTML": 16,
+        "paintCompositeRender": 13.6,
+        "scriptParseCompile": 5.4
+      },
+      "bootupMs": 18,
+      "longTasks": 0,
+      "longestTaskMs": null
+    },
+    "dom": {
+      "elements": 396,
+      "depth": 11,
+      "maxChildren": 16
+    },
+    "waste": {
+      "unusedJsBytes": 0,
+      "unusedCssBytes": 18318,
+      "legacyJsBytes": 0,
+      "duplicatedJsBytes": 0,
+      "unminifiedJsBytes": 0,
+      "unminifiedCssBytes": 0,
+      "renderBlockingMs": 251,
+      "renderBlockingCount": 1,
+      "poorlyCachedBytes": 0,
+      "poorlyCachedCount": 0
+    },
+    "accessibility": {
+      "failingCount": 0,
+      "applicableCount": 21,
+      "failingNodes": 0,
+      "failing": []
+    },
+    "bestPractices": {
+      "failingCount": 0,
+      "applicableCount": 17,
+      "failing": []
+    },
+    "seo": {
+      "failingCount": 0,
+      "applicableCount": 10,
+      "failing": []
+    },
+    "hygiene": {
+      "https": 1,
+      "hsts": null,
+      "csp": 1,
+      "clickjacking": null,
+      "originIsolation": 1,
+      "trustedTypes": 1,
+      "bfCache": 1,
+      "bfCacheFailures": 0,
+      "protocol": "h3",
+      "legacyHttpRequests": 0,
+      "redirectMs": 0,
+      "consoleErrors": 0,
+      "baselineLimitedFeatures": 28
+    },
+    "environment": {
+      "lighthouseVersion": "13.4.1",
+      "benchmarkIndex": 2921.5,
+      "formFactor": "mobile",
+      "throttlingMethod": "simulate",
+      "userAgent": "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Mobile Safari/537.36",
+      "fetchTime": "2026-12-18T14:36:49.091Z",
+      "runtimeMs": 7164.5
+    }
+  },
+  "field": null,
+  "axe": {
+    "navigationTimedOut": false,
+    "generator": {
+      "id": "hugo",
+      "name": "Hugo",
+      "icon": "Hugo",
+      "version": "0.172.3",
+      "source": "meta",
+      "raw": "Hugo 0.172.3"
+    },
+    "probe": {
+      "metas": [
+        "Hugo 0.172.3"
+      ],
+      "marks": [],
+      "markVersions": {}
+    },
+    "interstitial": null,
+    "host": {
+      "id": "netlify",
+      "name": "Netlify",
+      "icon": "Netlify",
+      "source": "x-nf-request-id"
+    },
+    "headers": {
+      "cf-ray": "a6bee711fa63c75d-MSP",
+      "server": "cloudflare",
+      "x-nf-request-id": "01MA4SB9TKEQVDAKXSFNQ5025M"
+    },
+    "violations": 0,
+    "passes": 469,
+    "incomplete": 0,
+    "violationRules": 0,
+    "version": "4.13.0",
+    "top": [],
+    "error": null
+  },
+  "consecutiveFailures": 0
+}
