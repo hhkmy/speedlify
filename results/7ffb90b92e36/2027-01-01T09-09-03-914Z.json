@@ -1,0 +1,20 @@
+{
+  "url": "https://stats.hhk.my.id/",
+  "name": "Stats",
+  "group": "services",
+  "groupName": "Services",
+  "timestamp": 1798794543914,
+  "date": "2027-01-01T09:09:03.914Z",
+  "runId": "2027-01-01T09-08-06-131Z",
+  "formFactor": "mobile",
+  "requestedRuns": 1,
+  "completedRuns": 0,
+  "durationMs": 4640,
+  "error": "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 526)",
+  "errors": [
+    "ERRORED_DOCUMENT_REQUEST: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 526)"
+  ],
+  "field": null,
+  "axe": null,
+  "consecutiveFailures": 18
+}
